@@ -4,7 +4,6 @@
 	import type { PageProps } from './$types';
 	import type { Options as RoughOptions } from 'roughjs/bin/core';
 
-	import { Footer } from '$lib/components/site';
 	import { RoughFrame, RoughShape, type Shape } from '$lib/components/ui';
 	import { DeskArea } from '$lib/components/desk';
 	import { CursorTooltip } from '$lib/components/actions';
@@ -508,7 +507,7 @@
 			{/if}
 
 			<!-- 3. Miscellaneous info and footer -->
-			<section class="relative w-screen px-4 pt-4 pb-7 md:h-auto md:shrink-0 md:pb-0">
+			<section class="relative w-screen px-4 pt-4 md:h-auto md:shrink-0 md:pb-0">
 				{#if isDesktop}
 					<p>Desktop version is undergoing</p>
 				{:else}
@@ -564,9 +563,6 @@
 					</div>
 				{/if}
 			</section>
-
-			<!-- Temporary secretary, I mean Footer -->
-			<Footer />
 		</div>
 	</div>
 
