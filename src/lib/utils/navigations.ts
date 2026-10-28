@@ -1,15 +1,14 @@
 // These are utils that related to navigations.
 // People needs navigations. Not always, but often is, isn't it?
 
-import { NAV_ROUTES } from '$lib/data';
+import type { RouteId } from '$app/types';
+import { NAV_ROUTES, type NavRouteKey } from '$lib/data';
 
-/** Resolve a Sanity page-link identifier to its SvelteKit route. */
-export function getPageRoute(id: string) {
-	const route = NAV_ROUTES[id];
-
-	if (!route) {
+/** Resolve a page-link identifier key to {@link NAV_ROUTES}. */
+export function getPageRoute(id: string): RouteId {
+	if (!Object.hasOwn(NAV_ROUTES, id)) {
 		throw new Error(`Page link "${id}" has no route defined in NAV_ROUTES.`);
 	}
 
-	return route;
+	return NAV_ROUTES[id as NavRouteKey];
 }

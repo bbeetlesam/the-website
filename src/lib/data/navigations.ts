@@ -11,13 +11,15 @@ import type { RouteId } from '$app/types';
  * NAV_ROUTES['games'] // → '/(header)/games'
  * NAV_ROUTES.games    // → '/(header)/games'
  */
-const NAV_ROUTES: Record<string, RouteId> = {
+const NAV_ROUTES = {
 	home: '/',
 	games: '/(header)/games',
 	blogs: '/(header)/blogs',
 	arts: '/(header)/arts',
 	bio: '/(header)/bio',
 	oddworks: '/(header)/oddworks'
-};
+} as const satisfies Record<string, RouteId>;
 
-export { NAV_ROUTES };
+type NavRouteKey = keyof typeof NAV_ROUTES;
+
+export { NAV_ROUTES, type NavRouteKey };
