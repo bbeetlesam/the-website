@@ -1,6 +1,6 @@
 <script lang="ts">
 	// Component props
-	const { footerLine }: { footerLine: string | undefined } = $props();
+	const { footerLine }: { footerLine: string } = $props();
 
 	const footerWavePath = $derived.by(() => {
 		const footerWaveCount = 1;
@@ -29,7 +29,7 @@
 
 <div class="relative isolate h-full w-screen px-4 pb-2">
 	<div class="flex flex-col justify-end gap-4 pt-15">
-		<p class="text-center font-balsamiq text-5xl">THIS IS A FOOTER</p>
+		<h2 class="text-center font-balsamiq text-5xl">THIS IS A FOOTER</h2>
 		<p class="text-justify">
 			The music dance and sing. They make the children really ring, and I spend the day
 			your way. Call it morning driving through the sound, in and out the valley!

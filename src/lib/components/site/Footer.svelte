@@ -3,6 +3,7 @@
 	import { getPageRoute } from '$lib/utils';
 
 	import FooterMobile from './footers/FooterMobile.svelte';
+	import FooterDesktopGames from './footers/FooterDesktopGames.svelte';
 
 	let {
 		getCurrentRoute,
@@ -21,6 +22,6 @@
 <!-- Desktop footer; some may have horizontal or vertical-based designs -->
 <footer class="hidden pl-0 md:block">
 	{#if getCurrentRoute === getPageRoute('games')}
-		<!-- WIP: add FooterDesktopGames -->
+		<FooterDesktopGames {footerLine} />
 	{/if}
 </footer>
