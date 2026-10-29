@@ -351,15 +351,18 @@
 
 <!-- 2. The Game gallery -->
 {#if isDesktop}
-	<section class="w-max px-2 py-6 md:h-full">
+	<section class="relative w-max px-2 py-10 md:h-full">
 		{#if desk}
+			<p class="absolute right-2 bottom-3 font-bricolage text-xs font-medium">
+				Designed by the people from <a
+					href={resolve(artPageLink)}
+					class="font-bold text-blue underline">Art Department</a
+				>.
+			</p>
+
+			<!-- Game desk -->
 			<div bind:this={deskContainer} class="h-full" style={`width: ${deskWidth}px;`}>
-				<RoughFrame
-					options={roughOptions}
-					scale={101}
-					changeOnHover
-					class="h-full w-full"
-				>
+				<RoughFrame options={roughOptions} scale={101} class="h-full w-full">
 					<DeskArea
 						{desk}
 						{deskScale}
@@ -473,7 +476,7 @@
 {/if}
 
 <!-- 3. Miscellaneous info and footer -->
-<section class="relative w-screen px-4 pt-4 md:h-auto md:shrink-0 md:pb-0">
+<section class="relative w-screen px-4 pt-4 md:h-auto md:w-full">
 	{#if isDesktop}
 		<p>Desktop version is undergoing</p>
 	{:else}
