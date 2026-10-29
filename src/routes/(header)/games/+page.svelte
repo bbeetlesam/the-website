@@ -64,9 +64,7 @@
 	const galleryShapeSizeRem = 2.75; // rem value
 	const galleryShapeGapRem = 1.5; // rem value
 
-	// currently scales the desk to fill the available height,
-	// allowing its width to expand proportionally
-	// the mobile layout will use a different constraint later
+	// The element whose available height determines the desk's scale.
 	let deskContainer = $state<HTMLElement>();
 	let deskContainerHeight = $state(0);
 
@@ -109,6 +107,12 @@
 		const html = document.documentElement;
 		const body = document.body;
 
+		// Read the current rendered height so the desk scale follows the actual layout
+		const measureDeskLayout = () => {
+			deskContainerHeight = isDesktop && deskContainer ? deskContainer.clientHeight : 0;
+		};
+
+		// Measure mobile gallery offsets and card geometry used by the scroll animation
 		const measureMobileGallery = () => {
 			if (!mobileGallery || !mobileGalleryStage || !mobileCardSlot) return;
 
@@ -171,13 +175,13 @@
 			};
 		};
 
-		const resizeObserver = new ResizeObserver((entries) => {
-			const deskEntry = entries.find((entry) => entry.target === deskContainer);
-			if (deskEntry) deskContainerHeight = deskEntry.contentRect.height;
+		const resizeObserver = new ResizeObserver(() => {
+			measureDeskLayout();
 			measureMobileGallery();
 			updateScrollPositions();
 		});
 
+		// Rebind responsive observers and measure after the desktop/mobile DOM has updated
 		const refreshLayout = async (desktop: boolean) => {
 			await tick();
 			resizeObserver.disconnect();
@@ -190,6 +194,7 @@
 				if (entranceShapes) resizeObserver.observe(entranceShapes);
 			}
 
+			measureDeskLayout();
 			measureMobileGallery();
 			updateScrollPositions();
 		};
@@ -202,7 +207,10 @@
 		body.classList.add('overscroll-none');
 
 		window.addEventListener('scroll', updateScrollPositions, { passive: true });
+
+		// Refresh measured dimensions immediately when the viewport changes size
 		const handleResize = () => {
+			measureDeskLayout();
 			measureMobileGallery();
 			updateScrollPositions();
 		};
@@ -351,7 +359,7 @@
 
 <!-- 2. The Game gallery -->
 {#if isDesktop}
-	<section class="relative w-max px-2 py-10 md:h-full">
+	<section class="relative w-max px-2 py-10 md:h-screen">
 		{#if desk}
 			<p class="absolute right-2 bottom-3 font-bricolage text-xs font-medium">
 				Designed by the people from <a
