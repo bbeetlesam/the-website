@@ -27,7 +27,7 @@
 	});
 </script>
 
-<div class="relative isolate h-full w-screen px-4 pb-2">
+<div class="relative isolate h-full w-full px-4 pb-2 md:px-4 lg:px-6">
 	<div class="flex flex-col justify-end gap-4 pt-15">
 		<h2 class="text-center font-balsamiq text-5xl">THIS IS A FOOTER</h2>
 		<p class="text-justify">
@@ -50,7 +50,7 @@
 	<svg
 		class="
   		pointer-events-none absolute top-0 left-1/2 -z-10 h-full w-full
-  		-translate-x-1/2 text-blue
+  		-translate-x-1/2 text-blue-1
 		"
 		viewBox="0 0 1000 1000"
 		preserveAspectRatio="none"

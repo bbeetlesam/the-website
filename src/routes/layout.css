@@ -13,27 +13,36 @@
 	--text-4xl: 2rem;
 	--text-5xl: 2.3rem;
 
-	--color-paper: #f6f5f4; /* fallback compatibility; too lazy to change all to paper-50 */
-	--color-paper-50: #f6f5f4;
-	--color-paper-100: #eaeae8;
-	--color-paper-200: #dad9d5;
-	--color-paper-300: #c2c0ba;
-	--color-paper-400: #a39f95;
-	--color-paper-500: #908b7e;
-	--color-paper-600: #7e796c;
-	--color-paper-700: #69645a;
-	--color-paper-800: #57534b;
-	--color-paper-900: #494640;
-	--color-paper-950: #25231f;
+	--color-paper: #f6f5f4;
+	--color-paper-1: #f6f5f4;
+	--color-paper-2: #eaeae8;
+	--color-paper-3: #dad9d5;
+	--color-paper-4: #c2c0ba;
+	--color-paper-5: #a39f95;
 
-	--color-dark-1: #1e1e1e; /* usually used for rough line colours */
-	--color-dark-2: #2e2a2e; /* primarily used for text */
-	--color-dark-3: #474a4c;
+	--color-dark-1: #0b0b0b; /* usually used for rough line colours */
+	--color-dark-2: #262626; /* primarily used for text */
+	--color-dark-3: #3d3d3d;
+	--color-dark-4: #505050;
+	--color-dark-5: #7c7c7c;
 
 	--color-blue: #0599bb;
+	--color-blue-0: #59adc7;
+	--color-blue-1: #0599bb;
+	--color-blue-2: #0087a5;
+	--color-blue-3: #00708a;
+
+	--color-cyan: #2b9da1;
+	--color-cyan-0: #5fafb1;
+	--color-cyan-2: #008b8f;
+	--color-cyan-3: #007377;
+
 	--color-purple: #c95bb5;
-	--color-cyan: #259ea2;
 	--color-red: #ef0000;
+
+	/* WIP: Format the colours later */
+	--color-link: var(--color-blue-1);
+	--color-main: var(--color-dark-1);
 
 	--font-winkysans: 'Winky Sans', sans-serif;
 	--font-balsamiq: 'Balsamiq Sans', sans-serif;

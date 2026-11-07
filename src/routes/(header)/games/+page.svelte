@@ -64,14 +64,14 @@
 	const galleryShapeSizeRem = 2.75; // rem value
 	const galleryShapeGapRem = 1.5; // rem value
 
-	// The element whose available height determines the desk's scale.
+	// The element whose available width determines the desk's scale.
 	let deskContainer = $state<HTMLElement>();
-	let deskContainerHeight = $state(0);
+	let deskContainerWidth = $state(0);
 
 	let deskScale = $derived(
-		deskContainerHeight > 0 ? deskContainerHeight / desk.size.height : 1
+		deskContainerWidth > 0 ? deskContainerWidth / desk.size.width : 1
 	);
-	let deskWidth = $derived(desk.size.width * deskScale);
+	let deskHeight = $derived(desk.size.height * deskScale);
 
 	// Default roughjs options for the Desk's RoughFrame
 	const roughOptions: RoughOptions = {
@@ -107,9 +107,9 @@
 		const html = document.documentElement;
 		const body = document.body;
 
-		// Read the current rendered height so the desk scale follows the actual layout
+		// Read the current rendered width so the desk scale follows the actual layout
 		const measureDeskLayout = () => {
-			deskContainerHeight = isDesktop && deskContainer ? deskContainer.clientHeight : 0;
+			deskContainerWidth = isDesktop && deskContainer ? deskContainer.clientWidth : 0;
 		};
 
 		// Measure mobile gallery offsets and card geometry used by the scroll animation
@@ -233,8 +233,8 @@
 <!-- 1. Entrance -->
 <section
 	class="
-			flex h-svh w-screen flex-col justify-center gap-2
-			p-4 md:h-screen md:shrink-0 md:gap-10 md:p-6 xl:p-8
+			flex h-svh w-full flex-col justify-center gap-2
+			py-4 md:shrink-0 md:gap-10
 		"
 >
 	<!-- Game definition -->
@@ -311,32 +311,15 @@
 			{/each}
 		</div>
 
-		<!-- See the gallery! -->
-		<div class="flex items-end gap-2 md:items-start md:gap-5">
-			<p class="text-end text-lg font-semibold md:text-xl lg:text-2xl">
-				See the <br /><span class="cursor-default font-baskerville font-bold italic"
-					>{isDesktop ? 'Mural' : 'Cards'}!</span
-				>
-			</p>
-			<div class="hidden md:block" aria-hidden="true">
-				<svg
-					width="40"
-					height="40"
-					viewBox="0 0 40 40"
-					fill="none"
-					xmlns="http://www.w3.org/2000/svg"
-				>
-					<path
-						d="M3 20H34M24 9L35 20L24 31"
-						stroke="currentColor"
-						stroke-width="3"
-						stroke-linecap="square"
-						stroke-linejoin="miter"
-					/>
-				</svg>
+		<!-- See the {Mural,Cards}! -->
+		<div class="flex items-center gap-1 md:gap-2">
+			<div class="text-lg font-semibold md:text-xl lg:text-2xl">
+				<p>See the</p>
+				<p class="font-baskerville italic">{isDesktop ? 'Mural' : 'Cards'}!</p>
 			</div>
 
-			<div class="block md:hidden" aria-hidden="true">
+			<!-- WIP: Change this to custom tailless arrow icon -->
+			<div class="block" aria-hidden="true">
 				<svg
 					width="40"
 					height="40"
@@ -359,17 +342,17 @@
 
 <!-- 2. The Game gallery -->
 {#if isDesktop}
-	<section class="relative w-max px-2 py-10 md:h-screen">
+	<section class="relative h-max w-full px-4 py-10">
 		{#if desk}
-			<p class="absolute right-2 bottom-3 font-bricolage text-xs font-medium">
+			<p class="absolute right-4 bottom-5 font-bricolage text-xs font-medium">
 				Designed by the people from <a
 					href={resolve(artPageLink)}
-					class="font-bold text-blue underline">Art Department</a
+					class="font-bold text-link underline">Art Department</a
 				>.
 			</p>
 
 			<!-- Game desk -->
-			<div bind:this={deskContainer} class="h-full" style={`width: ${deskWidth}px;`}>
+			<div bind:this={deskContainer} class="w-full" style={`height: ${deskHeight}px;`}>
 				<RoughFrame options={roughOptions} scale={101} class="h-full w-full">
 					<DeskArea
 						{desk}
@@ -385,7 +368,7 @@
 {:else}
 	<div
 		bind:this={mobileGallery}
-		class="relative w-[min(100%,30rem)] px-6"
+		class="relative mx-auto w-[min(100%,30rem)] px-6"
 		style={`height: ${Math.max(featuredGameList.length, 1) * 100}lvh;`}
 	>
 		<section bind:this={mobileGalleryStage} class="sticky top-0 h-lvh">
@@ -484,9 +467,11 @@
 {/if}
 
 <!-- 3. Miscellaneous info and footer -->
-<section class="relative w-screen px-4 pt-4 md:h-auto md:w-full">
+<section class="relative w-full px-4 pt-4 md:h-auto">
 	{#if isDesktop}
-		<p>Desktop version is undergoing</p>
+		<div class="flex justify-center">
+			<p>I'll design this little desktop section later</p>
+		</div>
 	{:else}
 		<div>
 			<RoughShape

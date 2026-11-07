@@ -2,8 +2,7 @@
 	import type { RouteId } from '$app/types';
 	import { getPageRoute } from '$lib/utils';
 
-	import FooterMobile from './footers/FooterMobile.svelte';
-	import FooterDesktopGames from './footers/FooterDesktopGames.svelte';
+	import FooterGames from './footers/FooterGames.svelte';
 
 	let {
 		getCurrentRoute,
@@ -14,14 +13,9 @@
 	} = $props();
 </script>
 
-<!-- Mobile footer; same vertical-based design for all pages -->
-<footer class="pt-8 sm:pt-10 md:hidden">
-	<FooterMobile {footerLine} />
-</footer>
-
-<!-- Desktop footer; some may have horizontal or vertical-based designs -->
-<footer class="hidden pl-0 md:block">
+<!-- Desktop footer -->
+<footer class="w-screen pt-8 sm:pt-10">
 	{#if getCurrentRoute === getPageRoute('games')}
-		<FooterDesktopGames {footerLine} />
+		<FooterGames {footerLine} />
 	{/if}
 </footer>
