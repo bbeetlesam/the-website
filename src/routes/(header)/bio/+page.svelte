@@ -2,7 +2,7 @@
 	// Way in progress.
 	// Just wait for it.
 	import { resolve } from '$app/paths';
-	import { NAV_ROUTES } from '#lib/data/index.ts';
+	import { NAV_ROUTES } from '#lib/data/navigations.ts';
 </script>
 
 <!-- The informative passage of Bio -->

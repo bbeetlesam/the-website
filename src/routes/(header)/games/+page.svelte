@@ -4,12 +4,14 @@
 	import type { PageProps } from './$types';
 	import type { Options as RoughOptions } from 'roughjs/bin/core';
 
-	import { RoughFrame, RoughShape, type Shape } from '#lib/components/ui/index.ts';
-	import { DeskArea } from '#lib/components/desk/index.ts';
-	import { CursorTooltip } from '#lib/components/actions/index.ts';
+	import RoughFrame from '#lib/components/ui/RoughFrame.svelte';
+	import RoughShape, { type Shape } from '#lib/components/ui/RoughShape.svelte';
+	import DeskArea from '#lib/components/desk/DeskArea.svelte';
+	import { CursorTooltip } from '#lib/components/actions/CursorTooltip.svelte';
 
 	import { getDesktopState } from '#lib/state/desktop.ts';
-	import { getIconAsset, getPageRoute } from '#lib/utils/index.ts';
+	import { getIconAsset } from '#lib/utils/assets.ts';
+	import { getPageRoute } from '#lib/utils/navigations.ts';
 
 	import playIcon from '#lib/assets/platform-icons/play.svg';
 	import webIcon from '#lib/assets/platform-icons/web.svg';

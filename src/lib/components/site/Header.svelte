@@ -4,7 +4,8 @@
 	import type { IconAssetList, PageLink } from '#lib/types/index.ts';
 	import { fade, slide } from 'svelte/transition';
 	import { quadInOut } from 'svelte/easing';
-	import { getIconAsset, getPageRoute } from '#lib/utils/index.ts';
+	import { getIconAsset } from '#lib/utils/assets.ts';
+	import { getPageRoute } from '#lib/utils/navigations.ts';
 
 	import favicon from '#lib/assets/favicon.svg';
 

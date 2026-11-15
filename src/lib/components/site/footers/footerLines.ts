@@ -1,4 +1,4 @@
-import { pickRandomItem } from '#lib/utils/index.ts';
+import { pickRandomItem } from '#lib/utils/random.ts';
 
 /** The complete list of available footer lines. */
 export const footerLines = [

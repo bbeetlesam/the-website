@@ -4,9 +4,11 @@
 	import type { PageProps } from './$types';
 
 	import type { Desk } from '#lib/types/index.ts';
-	import { getIconAsset, getPageRoute, scaleToFit } from '#lib/utils/index.ts';
-	import { DeskArea } from '#lib/components/desk/index.ts';
-	import { Modal } from '#lib/components/ui/index.ts';
+	import { getIconAsset } from '#lib/utils/assets.ts';
+	import { scaleToFit } from '#lib/utils/calc.ts';
+	import { getPageRoute } from '#lib/utils/navigations.ts';
+	import DeskArea from '#lib/components/desk/DeskArea.svelte';
+	import Modal from '#lib/components/ui/Modal.svelte';
 
 	// Page props (retrieved from +layout.server.ts)
 	let { data }: PageProps = $props();

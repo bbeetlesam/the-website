@@ -2,7 +2,7 @@
 // People needs navigations. Not always, but often is, isn't it?
 
 import type { RouteId } from '$app/types';
-import { NAV_ROUTES, type NavRouteKey } from '#lib/data/index.ts';
+import { NAV_ROUTES, type NavRouteKey } from '#lib/data/navigations.ts';
 
 /** Resolve a page-link identifier key to {@link NAV_ROUTES}. */
 export function getPageRoute(id: string): RouteId {

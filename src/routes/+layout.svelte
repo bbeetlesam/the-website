@@ -7,7 +7,7 @@
 	import type { LayoutData } from './$types';
 
 	import { provideDesktopState } from '#lib/state/desktop.ts';
-	import { watchDesktop } from '#lib/utils/index.ts';
+	import { watchDesktop } from '#lib/utils/breakpoints.ts';
 
 	let { children, data }: { children: Snippet; data: LayoutData } = $props();
 

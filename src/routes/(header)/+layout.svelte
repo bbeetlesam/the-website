@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import type { LayoutProps } from './$types';
-	import { Footer, Header } from '#lib/components/site/index.ts';
-	// import { HorizontalScroller } from '#lib/components/ui/index.ts';
+	import Footer from '#lib/components/site/Footer.svelte';
+	import Header from '#lib/components/site/Header.svelte';
+	// import HorizontalScroller from '#lib/components/ui/HorizontalScroller.svelte';
 
 	let { children, data }: LayoutProps = $props();
 
