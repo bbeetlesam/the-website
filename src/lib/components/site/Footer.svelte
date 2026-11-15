@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { RouteId } from '$app/types';
-	import { getPageRoute } from '$lib/utils';
+	import { getPageRoute } from '#lib/utils/index.ts';
 
 	import FooterGames from './footers/FooterGames.svelte';
 

@@ -1,7 +1,7 @@
 import type {
 	ICON_ASSETS_QUERY_RESULT,
 	TYPEFACES_QUERY_RESULT
-} from '$lib/sanity/sanity.types';
+} from '#lib/sanity/sanity.types.ts';
 
 /**
  * Represents an icon.

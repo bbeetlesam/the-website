@@ -1,7 +1,7 @@
 // Utility functions for working with media assets stuff
 // Well, this exists.
 
-import type { IconAsset, IconAssetList } from '$lib/types';
+import type { IconAsset, IconAssetList } from '#lib/types/index.ts';
 
 /**
  * Retrieves an Icon Asset from the given Icon Asset list by its ID.

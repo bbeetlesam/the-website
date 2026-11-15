@@ -1,4 +1,4 @@
-import type { DESKS_QUERY_RESULT } from '$lib/sanity/sanity.types';
+import type { DESKS_QUERY_RESULT } from '#lib/sanity/sanity.types.ts';
 
 /** Represents the interaction effect to apply when a desk item is interacted with. */
 export type InteractionEffect = NonNullable<DeskItem['interactionEffect']>;

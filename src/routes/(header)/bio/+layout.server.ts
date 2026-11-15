@@ -1,6 +1,6 @@
-import { client } from '$lib/sanity/client';
-import { SOCIAL_LINKS_QUERY } from '$lib/sanity/queries';
-import { socialLinksSchema, validateSanityResult } from '$lib/sanity/validation';
+import { client } from '#lib/sanity/client.ts';
+import { SOCIAL_LINKS_QUERY } from '#lib/sanity/queries.ts';
+import { socialLinksSchema, validateSanityResult } from '#lib/sanity/validation.ts';
 
 /**
  * Bio layout server load function.

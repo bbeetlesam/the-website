@@ -1,13 +1,13 @@
 <script lang="ts">
-	import '$lib/styles/app.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import '#lib/styles/app.css';
+	import favicon from '#lib/assets/favicon.svg';
 	import { page } from '$app/state';
-	import { env } from '$env/dynamic/public';
+	import { PUBLIC_SITE_URL } from '$app/env/public';
 	import { onMount, type Snippet } from 'svelte';
 	import type { LayoutData } from './$types';
 
-	import { provideDesktopState } from '$lib/state/desktop';
-	import { watchDesktop } from '$lib/utils';
+	import { provideDesktopState } from '#lib/state/desktop.ts';
+	import { watchDesktop } from '#lib/utils/index.ts';
 
 	let { children, data }: { children: Snippet; data: LayoutData } = $props();
 
@@ -17,7 +17,7 @@
 
 	/** Absolute canonical URL for the current route, or null when one shouldn't be emitted */
 	const canonicalUrl = $derived.by(() => {
-		const siteUrl = env.PUBLIC_SITE_URL;
+		const siteUrl = PUBLIC_SITE_URL;
 
 		if (!siteUrl || page.status >= 400) return null;
 

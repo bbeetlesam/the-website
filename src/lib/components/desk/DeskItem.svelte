@@ -13,8 +13,8 @@ navigation and interaction settings.
 
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import type { DeskItem } from '$lib/types';
-	import { getPageRoute } from '$lib/utils';
+	import type { DeskItem } from '#lib/types/index.ts';
+	import { getPageRoute } from '#lib/utils/index.ts';
 	import ItemFocusFrame from '../ui/ItemFocusFrame.svelte';
 	import BubbleLabel from '../ui/BubbleLabel.svelte';
 

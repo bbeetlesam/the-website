@@ -4,19 +4,19 @@
 	import type { PageProps } from './$types';
 	import type { Options as RoughOptions } from 'roughjs/bin/core';
 
-	import { RoughFrame, RoughShape, type Shape } from '$lib/components/ui';
-	import { DeskArea } from '$lib/components/desk';
-	import { CursorTooltip } from '$lib/components/actions';
+	import { RoughFrame, RoughShape, type Shape } from '#lib/components/ui/index.ts';
+	import { DeskArea } from '#lib/components/desk/index.ts';
+	import { CursorTooltip } from '#lib/components/actions/index.ts';
 
-	import { getDesktopState } from '$lib/state/desktop';
-	import { getIconAsset, getPageRoute } from '$lib/utils';
+	import { getDesktopState } from '#lib/state/desktop.ts';
+	import { getIconAsset, getPageRoute } from '#lib/utils/index.ts';
 
-	import playIcon from '$lib/assets/platform-icons/play.svg';
-	import webIcon from '$lib/assets/platform-icons/web.svg';
-	import linuxIcon from '$lib/assets/platform-icons/linux.svg';
-	import windowsIcon from '$lib/assets/platform-icons/windows.svg';
-	import androidIcon from '$lib/assets/platform-icons/android.svg';
-	import macIcon from '$lib/assets/platform-icons/apple.svg';
+	import playIcon from '#lib/assets/platform-icons/play.svg';
+	import webIcon from '#lib/assets/platform-icons/web.svg';
+	import linuxIcon from '#lib/assets/platform-icons/linux.svg';
+	import windowsIcon from '#lib/assets/platform-icons/windows.svg';
+	import androidIcon from '#lib/assets/platform-icons/android.svg';
+	import macIcon from '#lib/assets/platform-icons/apple.svg';
 
 	let { data }: PageProps = $props();
 

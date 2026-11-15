@@ -25,7 +25,7 @@
 
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import tokens from '$lib/styles/tokens';
+	import tokens from '#lib/styles/tokens.ts';
 
 	type Props = {
 		label?: string;

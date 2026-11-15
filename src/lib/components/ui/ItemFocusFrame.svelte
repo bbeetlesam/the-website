@@ -11,8 +11,8 @@ The canvas is used to draw the focus lines around the item using roughjs
 	import type { Options as RoughOptions } from 'roughjs/bin/core';
 	import type { RoughCanvas } from 'roughjs/bin/canvas';
 
-	import type { DeskItem } from '$lib/types';
-	import tokens from '$lib/styles/tokens';
+	import type { DeskItem } from '#lib/types/index.ts';
+	import tokens from '#lib/styles/tokens.ts';
 
 	// Component props
 	const {

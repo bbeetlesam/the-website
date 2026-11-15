@@ -35,7 +35,7 @@ the horizontal flow experience.
 <script lang="ts">
 	import { onMount, tick, type Snippet } from 'svelte';
 
-	import { getDesktopState } from '$lib/state/desktop';
+	import { getDesktopState } from '#lib/state/desktop.ts';
 
 	let { children }: { children: Snippet } = $props();
 

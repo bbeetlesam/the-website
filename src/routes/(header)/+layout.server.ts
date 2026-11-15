@@ -1,4 +1,4 @@
-import { getRandomFooterLine } from '$lib/components/site/footers/footerLines';
+import { getRandomFooterLine } from '#lib/components/site/footers/footerLines.ts';
 
 export function load() {
 	return {

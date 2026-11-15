@@ -13,7 +13,7 @@
 -->
 
 <script lang="ts">
-	import type { Desk } from '$lib/types';
+	import type { Desk } from '#lib/types/index.ts';
 	import { default as DeskItem } from './DeskItem.svelte';
 
 	// Component props

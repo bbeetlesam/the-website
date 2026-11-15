@@ -1,5 +1,5 @@
 import { createClient } from '@sanity/client';
-import { PUBLIC_SANITY_PROJECT_ID, PUBLIC_SANITY_DATASET } from '$env/static/public';
+import { PUBLIC_SANITY_PROJECT_ID, PUBLIC_SANITY_DATASET } from '$app/env/public';
 
 export const client = createClient({
 	projectId: PUBLIC_SANITY_PROJECT_ID,

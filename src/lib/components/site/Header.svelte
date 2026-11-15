@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import type { IconAssetList, PageLink } from '$lib/types';
+	import type { IconAssetList, PageLink } from '#lib/types/index.ts';
 	import { fade, slide } from 'svelte/transition';
 	import { quadInOut } from 'svelte/easing';
-	import { getIconAsset, getPageRoute } from '$lib/utils';
+	import { getIconAsset, getPageRoute } from '#lib/utils/index.ts';
 
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 
 	// Component props
 	const {

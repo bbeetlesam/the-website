@@ -3,10 +3,10 @@
 	import { resolve } from '$app/paths';
 	import type { PageProps } from './$types';
 
-	import type { Desk } from '$lib/types';
-	import { getIconAsset, getPageRoute, scaleToFit } from '$lib/utils';
-	import { DeskArea } from '$lib/components/desk';
-	import { Modal } from '$lib/components/ui';
+	import type { Desk } from '#lib/types/index.ts';
+	import { getIconAsset, getPageRoute, scaleToFit } from '#lib/utils/index.ts';
+	import { DeskArea } from '#lib/components/desk/index.ts';
+	import { Modal } from '#lib/components/ui/index.ts';
 
 	// Page props (retrieved from +layout.server.ts)
 	let { data }: PageProps = $props();

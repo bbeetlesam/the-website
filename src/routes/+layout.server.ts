@@ -1,17 +1,17 @@
-import { client } from '$lib/sanity/client';
+import { client } from '#lib/sanity/client.ts';
 import {
 	PAGE_LINKS_QUERY,
 	DESKS_QUERY,
 	TYPEFACES_QUERY,
 	ICON_ASSETS_QUERY
-} from '$lib/sanity/queries';
+} from '#lib/sanity/queries.ts';
 import {
 	desksSchema,
 	iconAssetsSchema,
 	pageLinksSchema,
 	typefacesSchema,
 	validateSanityResult
-} from '$lib/sanity/validation';
+} from '#lib/sanity/validation.ts';
 
 /** Fetch shared navigation, home desks, typefaces, and icon assets from Sanity. */
 export async function load() {

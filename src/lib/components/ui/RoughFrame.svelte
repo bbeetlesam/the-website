@@ -25,7 +25,7 @@ independently.
 	import rough from 'roughjs';
 	import type { Options as RoughOptions } from 'roughjs/bin/core';
 	import type { Snippet } from 'svelte';
-	import tokens from '$lib/styles/tokens';
+	import tokens from '#lib/styles/tokens.ts';
 
 	type Scale = {
 		x?: number;

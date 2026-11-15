@@ -2,7 +2,7 @@ import type {
 	FEATURED_GAME_LINKS_QUERY_RESULT,
 	PAGE_LINKS_QUERY_RESULT,
 	SOCIAL_LINKS_QUERY_RESULT
-} from '$lib/sanity/sanity.types';
+} from '#lib/sanity/sanity.types.ts';
 import type { DeskItem } from './desk';
 
 /**
