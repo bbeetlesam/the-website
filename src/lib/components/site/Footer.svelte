@@ -5,17 +5,17 @@
 	import FooterGames from './footers/FooterGames.svelte';
 
 	let {
-		getCurrentRoute,
+		currentRoute,
 		footerLine
 	}: {
-		getCurrentRoute: RouteId | null;
+		currentRoute: RouteId | null;
 		footerLine: string;
 	} = $props();
 </script>
 
 <!-- Desktop footer -->
 <footer class="w-screen pt-8 sm:pt-10">
-	{#if getCurrentRoute === getPageRoute('games')}
+	{#if currentRoute === getPageRoute('games')}
 		<FooterGames {footerLine} />
 	{/if}
 </footer>

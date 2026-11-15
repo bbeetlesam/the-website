@@ -27,5 +27,5 @@
 	<div class="w-full px-3 md:px-4 lg:px-6">
 		{@render children()}
 	</div>
-	<Footer getCurrentRoute={page.route?.id ?? null} {footerLine} />
+	<Footer currentRoute={page.route?.id ?? null} {footerLine} />
 </div>

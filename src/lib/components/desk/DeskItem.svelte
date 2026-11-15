@@ -15,8 +15,8 @@ navigation and interaction settings.
 	import { resolve } from '$app/paths';
 	import type { DeskItem } from '#lib/types/index.ts';
 	import { getPageRoute } from '#lib/utils/navigations.ts';
-	import ItemFocusFrame from '../ui/ItemFocusFrame.svelte';
-	import BubbleLabel from '../ui/BubbleLabel.svelte';
+	import ItemFocusFrame from '#lib/components/ui/ItemFocusFrame.svelte';
+	import BubbleLabel from '#lib/components/ui/BubbleLabel.svelte';
 
 	// Component props
 	const {
