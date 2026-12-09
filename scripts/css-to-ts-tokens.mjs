@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import postcss from 'postcss';
 import prettier from 'prettier';
 
-const cssPath = new URL('../src/lib/styles/app.css', import.meta.url);
+const cssPath = new URL('../src/lib/styles/tokens.css', import.meta.url);
 const outputPath = new URL('../src/lib/styles/tokens.ts', import.meta.url);
 const css = await readFile(cssPath, 'utf8');
 const root = postcss.parse(css, { from: cssPath.pathname });
@@ -44,7 +44,7 @@ const renderGroup = (tokens) =>
 		.map(([key, value]) => `\t\t${JSON.stringify(key)}: ${JSON.stringify(value)},`)
 		.join('\n');
 
-const generated = `// This file is generated from the color and font tokens in src/lib/styles/app.css.\n// Run pnpm tokens:generate after changing those declarations.\n\nconst tokens = {\n\tcolor: {\n${renderGroup(groups.color)}\n\t},\n\tfont: {\n${renderGroup(groups.font)}\n\t}\n} as const;\n\nexport default tokens;\n`;
+const generated = `// This file is generated from the color and font tokens in src/lib/styles/tokens.css.\n// Run pnpm tokens:generate after changing those declarations.\n\nconst tokens = {\n\tcolor: {\n${renderGroup(groups.color)}\n\t},\n\tfont: {\n${renderGroup(groups.font)}\n\t}\n} as const;\n\nexport default tokens;\n`;
 const prettierConfig = await prettier.resolveConfig(outputPath.pathname);
 const formatted = await prettier.format(generated, {
 	...prettierConfig,

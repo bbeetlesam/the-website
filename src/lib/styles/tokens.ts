@@ -1,4 +1,4 @@
-// This file is generated from the color and font tokens in src/lib/styles/app.css.
+// This file is generated from the color and font tokens in src/lib/styles/tokens.css.
 // Run pnpm tokens:generate after changing those declarations.
 
 const tokens = {
