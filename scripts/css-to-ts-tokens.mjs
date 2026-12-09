@@ -8,11 +8,45 @@ const css = await readFile(cssPath, 'utf8');
 const root = postcss.parse(css, { from: cssPath.pathname });
 const theme = root.nodes.find((node) => node.type === 'atrule' && node.name === 'theme');
 
+/** Maps CSS variable names to their resolved values */
+const groups = { color: new Map(), font: new Map() };
+
 if (!theme) {
 	throw new Error(`Could not find @theme in ${cssPath.pathname}`);
 }
 
-const groups = { color: new Map(), font: new Map() };
+const properties = new Map();
+root.walkDecls((decl) => {
+	if (decl.prop.startsWith('--')) properties.set(decl.prop, decl.value.trim());
+});
+
+/** Resolve `var(--x)` chains to literals */
+const resolveVariables = (value, property, seen = new Set()) => {
+	if (seen.has(property)) {
+		throw new Error(`Circular variable reference: ${property}`);
+	}
+	seen.add(property);
+
+	let resolved = value.trim();
+	while (resolved.includes('var(')) {
+		const next = resolved.replace(
+			/var\(\s*(--[\w-]+)\s*(?:,\s*([^)]*))?\)/g,
+			(_, name, fallback) => {
+				const replacement = properties.get(name) ?? fallback?.trim();
+				if (!replacement) {
+					throw new Error(`Could not resolve ${name} in ${property}`);
+				}
+				return resolveVariables(replacement, name, new Set(seen));
+			}
+		);
+		if (next === resolved) {
+			throw new Error(`Unresolved var() in ${property}: ${resolved}`);
+		}
+		resolved = next;
+	}
+
+	return resolved;
+};
 
 for (const node of theme.nodes ?? []) {
 	if (node.type !== 'decl') continue;
@@ -30,7 +64,7 @@ for (const node of theme.nodes ?? []) {
 		throw new Error(`Duplicate ${prefix} token key "${key}" from ${node.prop}`);
 	}
 
-	groups[prefix].set(key, node.value);
+	groups[prefix].set(key, resolveVariables(node.value, node.prop));
 }
 
 for (const [group, tokens] of Object.entries(groups)) {
