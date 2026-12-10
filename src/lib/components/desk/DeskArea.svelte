@@ -34,7 +34,7 @@
 </script>
 
 <div
-	class="{className} {debug ? 'outline-2 outline-green-600' : ''}"
+	class="{className} {debug ? 'outline-2 outline-on-surface-green' : ''}"
 	style={`
 		width: ${desk.size.width}px;
 		height: ${desk.size.height}px;

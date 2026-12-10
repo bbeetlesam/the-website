@@ -3,7 +3,7 @@
 The canvas is used to draw the focus lines around the item using roughjs
 
 @prop item: DeskItem - The item on which the focus frame is displayed.
-@prop strokeColor: string - The colour of the focus lines. Defaults to ``'#1e1e1e'` .
+@prop strokeColor: string - The colour of the focus lines. Defaults to the outline token.
 -->
 
 <script lang="ts">
@@ -17,7 +17,7 @@ The canvas is used to draw the focus lines around the item using roughjs
 	// Component props
 	const {
 		item,
-		strokeColor = tokens.color.dark1
+		strokeColor = tokens.color.outline
 	}: {
 		item: DeskItem;
 		strokeColor?: string;

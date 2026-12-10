@@ -12,36 +12,31 @@
 	--text-4xl: 2rem;
 	--text-5xl: 2.3rem;
 
-	--color-paper: #f6f5f4;
-	--color-paper-1: #f6f5f4;
-	--color-paper-2: #eaeae8;
-	--color-paper-3: #dad9d5;
-	--color-paper-4: #c2c0ba;
-	--color-paper-5: #a39f95;
+	--color-surface: #dce0e8;
+	--color-surface-container: #e6e9ef;
+	--color-surface-inverse: #313244;
 
-	--color-dark-1: #0b0b0b; /* usually used for rough line colours */
-	--color-dark-2: #262626; /* primarily used for text */
-	--color-dark-3: #3d3d3d;
-	--color-dark-4: #505050;
-	--color-dark-5: #7c7c7c;
+	--color-on-surface: #313244;
+	--color-on-surface-inverse: #dce0e8;
+	--color-on-surface-container: #313244;
+	--color-on-surface-strong: #232634;
+	--color-on-surface-muted: #494d64;
+	--color-on-surface-link: #3b70db;
+	--color-on-surface-blue: #3b70db;
+	--color-on-surface-green: #179299;
+	--color-on-surface-purple: #8839ef;
+	--color-on-surface-red: #d20f39;
 
-	--color-blue: #0599bb;
-	--color-blue-0: #59adc7;
-	--color-blue-1: #0599bb;
-	--color-blue-2: #0087a5;
-	--color-blue-3: #00708a;
+	--color-primary: #74c7ec;
+	--color-on-primary: #363a4f;
+	--color-secondary: #a1dfc5;
+	--color-on-secondary: #363a4f;
+	--color-tertiary: #b4befe;
+	--color-on-tertiary: #363a4f;
 
-	--color-cyan: #2b9da1;
-	--color-cyan-0: #5fafb1;
-	--color-cyan-2: #008b8f;
-	--color-cyan-3: #007377;
-
-	--color-purple: #c95bb5;
-	--color-red: #ef0000;
-
-	/* WIP: Format the colours later */
-	--color-link: var(--color-blue-1);
-	--color-main: var(--color-dark-1);
+	--color-outline: #363a4f;
+	--color-error: #de3564;
+	--color-scrim: rgb(0 0 0 / 30%);
 
 	--font-winkysans: 'Winky Sans', sans-serif;
 	--font-balsamiq: 'Balsamiq Sans', sans-serif;

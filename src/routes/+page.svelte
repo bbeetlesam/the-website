@@ -124,7 +124,7 @@
 	{:else if deskStatus === 'error'}
 		<!--Fallback display if the desk failed to load -->
 		<div class="flex flex-col gap-6 px-6 font-balsamiq">
-			<p role="status" class="text-center text-lg text-dark-2">
+			<p role="status" class="text-center text-lg text-on-surface">
 				The desk is unavailable right now :(
 			</p>
 			<div class="text-center">
@@ -135,7 +135,7 @@
 							<li>
 								<a
 									href={resolve(getPageRoute(pageLink.id))}
-									class="font-akt font-medium text-cyan underline active:text-red"
+									class="font-akt font-medium text-on-surface-green underline active:text-on-surface-red"
 								>
 									{pageLink.title}
 								</a>

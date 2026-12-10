@@ -28,8 +28,8 @@
 </script>
 
 <div class="relative isolate h-full w-full px-4 pb-2 md:px-4 lg:px-6">
-	<div class="flex flex-col justify-end gap-4 pt-15">
-		<h2 class="text-center font-balsamiq text-5xl">THIS IS A FOOTER</h2>
+	<div class="flex flex-col justify-end gap-4 pt-15 text-on-primary">
+		<h2 class="text-center font-balsamiq text-5xl text-on-primary">THIS IS A FOOTER</h2>
 		<p class="text-justify">
 			The music dance and sing. They make the children really ring, and I spend the day
 			your way. Call it morning driving through the sound, in and out the valley!
@@ -50,7 +50,7 @@
 	<svg
 		class="
   		pointer-events-none absolute top-0 left-1/2 -z-10 h-full w-full
-  		-translate-x-1/2 text-blue-1
+  		-translate-x-1/2 text-primary
 		"
 		viewBox="0 0 1000 1000"
 		preserveAspectRatio="none"
