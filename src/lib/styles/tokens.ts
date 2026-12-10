@@ -4,14 +4,14 @@
 const tokens = {
 	color: {
 		surface: '#dce0e8',
-		surfaceContainer: '#e6e9ef',
+		surfaceContainer: '#eff1f5',
 		surfaceInverse: '#313244',
 		onSurface: '#313244',
 		onSurfaceInverse: '#dce0e8',
 		onSurfaceContainer: '#313244',
 		onSurfaceStrong: '#232634',
 		onSurfaceMuted: '#494d64',
-		onSurfaceLink: '#3b70db',
+		onSurfaceLink: '#2558c9',
 		onSurfaceBlue: '#3b70db',
 		onSurfaceGreen: '#179299',
 		onSurfacePurple: '#8839ef',
@@ -24,7 +24,8 @@ const tokens = {
 		onTertiary: '#363a4f',
 		outline: '#363a4f',
 		error: '#de3564',
-		scrim: 'rgb(0 0 0 / 30%)'
+		onError: '#dce0e8',
+		scrim: '#1e1e2e45'
 	},
 	font: {
 		winkysans: "'Winky Sans', sans-serif",

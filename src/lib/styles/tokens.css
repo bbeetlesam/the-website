@@ -13,7 +13,7 @@
 	--text-5xl: 2.3rem;
 
 	--color-surface: #dce0e8;
-	--color-surface-container: #e6e9ef;
+	--color-surface-container: #eff1f5;
 	--color-surface-inverse: #313244;
 
 	--color-on-surface: #313244;
@@ -21,7 +21,7 @@
 	--color-on-surface-container: #313244;
 	--color-on-surface-strong: #232634;
 	--color-on-surface-muted: #494d64;
-	--color-on-surface-link: #3b70db;
+	--color-on-surface-link: #2558c9;
 	--color-on-surface-blue: #3b70db;
 	--color-on-surface-green: #179299;
 	--color-on-surface-purple: #8839ef;
@@ -36,7 +36,8 @@
 
 	--color-outline: #363a4f;
 	--color-error: #de3564;
-	--color-scrim: rgb(0 0 0 / 30%);
+	--color-on-error: #dce0e8;
+	--color-scrim: #1e1e2e45;
 
 	--font-winkysans: 'Winky Sans', sans-serif;
 	--font-balsamiq: 'Balsamiq Sans', sans-serif;

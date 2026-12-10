@@ -93,7 +93,7 @@ Enabling this will prevent the modal from being closed by clicking outside of it
 			<div
 				class="
 				  absolute top-0 {titlebarPositionClass} z-20 -translate-y-1/2 cursor-default
-				  rounded-lg border-2 border-outline bg-surface-container px-4 py-1 text-on-surface
+				  rounded-lg border-2 border-outline bg-primary px-4 py-1 text-on-primary
 				"
 			>
 				<h2 class="font-balsamiq text-xl font-bold whitespace-nowrap">{title}</h2>
@@ -105,8 +105,8 @@ Enabling this will prevent the modal from being closed by clicking outside of it
 			<div
 				class="
 				  absolute top-0 {closeButtonClass} z-20 -translate-y-1/2
-				  rounded-lg border-2 border-outline bg-on-surface-red text-surface
-					shadow-md hover:brightness-90
+				  rounded-lg border-2 border-outline bg-error text-surface
+					shadow-md hover:brightness-85
 				"
 			>
 				<button
@@ -123,7 +123,7 @@ Enabling this will prevent the modal from being closed by clicking outside of it
 		<!-- Main modal content -->
 		<section
 			class={`
-				modal-content rounded-xl border-2 border-outline bg-surface-container
+				modal-content rounded-xl border-2 border-outline bg-surface
 				p-4 text-on-surface sm:p-6 ${title ? 'pt-7 sm:pt-8' : ''}
 			`}
 		>

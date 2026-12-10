@@ -52,7 +52,7 @@
 		tipOffsetX = 0,
 		tipOffsetY = 0,
 		bubbleOffsetX = 0,
-		bubbleColor = tokens.color.surface,
+		bubbleColor = tokens.color.surfaceContainer,
 		textColor = tokens.color.onSurface,
 		outlineSize = 2.5,
 		outlineColor = tokens.color.outline,
