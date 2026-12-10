@@ -1,0 +1,48 @@
+/* strips and stripes here and there */
+
+@theme {
+	--text-base: 1.1rem;
+	--text-sm: 1rem;
+	--text-xs: 0.825rem;
+	--text-xss: 0.75rem;
+	--text-lg: 1.25rem;
+	--text-xl: 1.375rem;
+	--text-2xl: 1.5rem;
+	--text-3xl: 1.75rem;
+	--text-4xl: 2rem;
+	--text-5xl: 2.3rem;
+
+	--color-surface: #dce0e8;
+	--color-surface-container: #eff1f5;
+	--color-surface-inverse: #313244;
+
+	--color-on-surface: #313244;
+	--color-on-surface-inverse: #dce0e8;
+	--color-on-surface-container: #313244;
+	--color-on-surface-strong: #232634;
+	--color-on-surface-muted: #494d64;
+	--color-on-surface-link: #2558c9;
+	--color-on-surface-blue: #3b70db;
+	--color-on-surface-green: #179299;
+	--color-on-surface-purple: #8839ef;
+	--color-on-surface-red: #d20f39;
+
+	--color-primary: #74c7ec;
+	--color-on-primary: #363a4f;
+	--color-secondary: #a1dfc5;
+	--color-on-secondary: #363a4f;
+	--color-tertiary: #b4befe;
+	--color-on-tertiary: #363a4f;
+
+	--color-outline: #363a4f;
+	--color-error: #de3564;
+	--color-on-error: #dce0e8;
+	--color-scrim: #1e1e2e45;
+
+	--font-winkysans: 'Winky Sans', sans-serif;
+	--font-balsamiq: 'Balsamiq Sans', sans-serif;
+	--font-akt: 'Akt', Inter, sans-serif;
+	--font-baskerville: 'Libre Baskerville', serif;
+	--font-bricolage: 'Bricolage Grotesque', sans-serif;
+	--font-mono: 'Martian Mono', monospace;
+}

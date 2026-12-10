@@ -61,8 +61,8 @@ independently.
 
 	const defaultOptions: RoughOptions = {
 		strokeWidth: 2,
-		stroke: tokens.color.dark2,
-		fill: tokens.color.paper
+		stroke: tokens.color.onSurface,
+		fill: tokens.color.surface
 	};
 
 	const mergedOptions: RoughOptions = $derived({

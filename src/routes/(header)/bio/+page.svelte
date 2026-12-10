@@ -8,15 +8,15 @@
 <!-- The informative passage of Bio -->
 <div class="flex flex-1 items-center justify-center">
 	<div class="flex w-[90%] flex-col gap-3 md:w-[60%]">
-		<h2 class="text-center text-2xl font-semibold">Intermezzo</h2>
+		<h1 class="text-center text-3xl">Knowing You</h1>
 		<div class="space-y-4 text-center text-base">
 			<p>
-				Bienvenue, this is a Blog page where I write about stuff and things. I think this
-				page could be a way for me to pour my thoughts into a visual form — tangible to
-				various eyes and minds — that can tickle your past, current, and future
-				comprehensibility, so while you are reading this, I hope you can understand that
-				I'm still <span class="font-semibold">developing</span>
-				this little edge section and politely wait until it's ready to be served to you.
+				Do I wanna know? Ehm, speaking about nonsense, as the day breaks with dawn, the
+				misty morning way comes to the horizon, and the dawn masquerades, there is one
+				thing worth mentioning here: who wrote this piece of garbage? The answer is that
+				even the writer himself doesn't know his true identity (perhaps he's a 21st
+				Century Schizoid Man?). Okay okay, I will fill in my identity here, but later. May
+				I?
 			</p>
 			<p class="text-sm">
 				Thank you for your patience — and your curiosity. Mind to <a

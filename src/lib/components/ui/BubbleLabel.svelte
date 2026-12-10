@@ -52,10 +52,10 @@
 		tipOffsetX = 0,
 		tipOffsetY = 0,
 		bubbleOffsetX = 0,
-		bubbleColor = tokens.color.paper,
-		textColor = tokens.color.dark2,
+		bubbleColor = tokens.color.surfaceContainer,
+		textColor = tokens.color.onSurface,
 		outlineSize = 2.5,
-		outlineColor = tokens.color.dark2,
+		outlineColor = tokens.color.outline,
 		borderRadius = 12,
 		shadow = '2px 8px 12px rgba(0, 0, 0, 0.35)'
 	}: Props = $props();

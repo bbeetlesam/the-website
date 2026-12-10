@@ -21,10 +21,10 @@
 </script>
 
 <!-- Header and Footer for 'header' group routes -->
-<div class="flex min-h-0 w-screen flex-col">
+<div class="flex min-h-0 w-screen flex-1 flex-col">
 	<Header pageLinks={data.pageLinks} iconAssets={data.iconAssets} />
 
-	<div class="w-full px-3 md:px-4 lg:px-6">
+	<div class="flex w-full flex-1 flex-col px-3 md:px-4 lg:px-6">
 		{@render children()}
 	</div>
 	<Footer currentRoute={page.route?.id ?? null} {footerLine} />

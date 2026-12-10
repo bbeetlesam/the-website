@@ -29,8 +29,8 @@
 	 * <button
 	 *   use:CursorTooltip={{
 	 *     text: 'Check who the walrus is',
-	 *     className: 'bg-blue text-paper',
-	 *     style: { outline: '2px solid red' }
+	 *     className: 'bg-on-surface-blue text-surface',
+	 *     style: { outline: '2px solid var(--color-on-surface-red)' }
 	 *   }}
 	 * >
 	 *   Walrus!
@@ -123,15 +123,15 @@
 		:global(.cursor-tooltip) {
 			padding: 0.35rem;
 			border-radius: 0 0.6rem 0.6rem 0.6rem;
-			background: #a1dfc5;
-			color: var(--color-dark-2);
+			background: var(--color-secondary);
+			color: var(--color-on-secondary);
 			font-family: var(--font-balsamiq);
 			font-size: 0.835rem;
 			font-weight: bold;
 			line-height: 1;
 			white-space: nowrap;
 			transition: opacity 100ms ease;
-			outline: 2.5px solid var(--color-dark-1);
+			outline: 2.5px solid var(--color-outline);
 		}
 	}
 </style>

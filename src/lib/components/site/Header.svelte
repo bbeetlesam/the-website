@@ -144,7 +144,7 @@
 					}}
 				>
 					<div
-						class="flex w-max flex-col gap-2 bg-paper pt-2 pr-2 pb-3 pl-3"
+						class="flex w-max flex-col gap-2 bg-surface-container pt-2 pr-2 pb-3 pl-3"
 						transition:fade={{ duration: 175 }}
 					>
 						<!-- Title and the nav icon toggler -->
@@ -214,7 +214,7 @@
 		<!-- Nav dock -->
 		{#if isMobileNavOpen}
 			<nav
-				class="z-10 w-full rounded-br-lg bg-paper py-2 outline-3 outline-dark-2"
+				class="z-10 w-full rounded-br-lg bg-surface-container py-2 outline-3 outline-outline"
 				transition:slide={{ duration: 250 }}
 			>
 				<ul class="flex justify-evenly">
@@ -238,7 +238,7 @@
 				type="button"
 				aria-label={isMobileNavOpen ? 'Close navigation menu' : 'Open navigation menu'}
 				aria-expanded={isMobileNavOpen}
-				class="z-0 cursor-pointer rounded-b-md bg-paper px-1 py-1.5 outline-3 outline-dark-2"
+				class="z-0 cursor-pointer rounded-b-md bg-surface-container px-1 py-1.5 outline-3 outline-outline"
 				onclick={() => (isMobileNavOpen = !isMobileNavOpen)}
 			>
 				<div

@@ -28,7 +28,16 @@
 	const artPageLink = getPageRoute('arts');
 
 	/** The console (PlayStation) icons for the Entrance section. */
-	const psIcons: { type: Shape; color: string }[] = [
+	type PsIconColor = 'red' | 'blue' | 'purple' | 'cyan';
+
+	const psIconColorClass: Record<PsIconColor, string> = {
+		red: 'text-on-surface-red',
+		blue: 'text-on-surface-blue',
+		purple: 'text-on-surface-purple',
+		cyan: 'text-on-surface-green'
+	};
+
+	const psIcons: { type: Shape; color: PsIconColor }[] = [
 		{ type: 'circle', color: 'red' },
 		{ type: 'cross', color: 'blue' },
 		{ type: 'square', color: 'purple' },
@@ -245,28 +254,28 @@
 			{#if isDesktop}
 				<p class="text-start font-bricolage text-xl font-bold xl:text-2xl">
 					"A <span
-						class="cursor-default font-balsamiq text-blue"
+						class="cursor-default font-balsamiq text-on-surface-blue"
 						use:CursorTooltip={{ text: 'Pronounced: /geɪm/' }}
 					>
 						game</span
 					>
 					is a form of
 					<span
-						class="cursor-default font-balsamiq text-cyan"
+						class="cursor-default font-balsamiq text-on-surface-green"
 						use:CursorTooltip={{ text: 'Part of our souls!' }}>art</span
 					>
 					in which participants, termed
 					<span
-						class="cursor-default font-balsamiq text-purple"
+						class="cursor-default font-balsamiq text-on-surface-purple"
 						use:CursorTooltip={{ text: 'Experienced, are you?' }}>players</span
 					>, make decisions in order to manage resources through game tokens in the
 					pursuit of a
 					<span
-						class="cursor-default font-balsamiq text-red"
+						class="cursor-default font-balsamiq text-on-surface-red"
 						use:CursorTooltip={{ text: 'What ya wanna achieve?' }}>goal</span
 					>."
 				</p>
-				<p class="text-start text-sm text-dark-3">
+				<p class="text-start text-sm text-on-surface-muted">
 					— Costikyan, Greg (1994). <span
 						><a href="http://www.costik.com/nowords2002.pdf" target="_blank"
 							>"I Have No Words & I Must Design."</a
@@ -275,11 +284,14 @@
 				</p>
 			{:else}
 				<p class="text-start font-bricolage text-xl font-bold">
-					"A form of <span class="cursor-default font-balsamiq text-blue">art</span>
+					"A form of <span class="cursor-default font-balsamiq text-on-surface-blue"
+						>art</span
+					>
 					for you,
-					<span class="cursor-default font-balsamiq text-purple">players</span>!"
+					<span class="cursor-default font-balsamiq text-on-surface-purple">players</span
+					>!"
 				</p>
-				<p class="text-start text-sm text-dark-3">— Me, probably (2026).</p>
+				<p class="text-start text-sm text-on-surface-muted">— Me, probably (2026).</p>
 			{/if}
 		</div>
 
@@ -308,7 +320,7 @@
 				<RoughShape
 					type={psIcon.type}
 					thickness={12}
-					class={`size-7 sm:size-8 lg:size-9 text-${psIcon.color}`}
+					class={`size-7 sm:size-8 lg:size-9 ${psIconColorClass[psIcon.color]}`}
 				/>
 			{/each}
 		</div>
@@ -349,7 +361,7 @@
 			<p class="absolute right-4 bottom-5 font-bricolage text-xs font-medium">
 				Designed by the people from <a
 					href={resolve(artPageLink)}
-					class="font-bold text-link underline">Art Department</a
+					class="font-bold text-on-surface-link underline">Art Department</a
 				>.
 			</p>
 
@@ -386,7 +398,7 @@
 						<article
 							class="
   										absolute left-0 flex w-full flex-col overflow-hidden
-  										rounded-[1.25rem] border-3 border-dark-1 bg-dark-2 p-1
+  										rounded-[1.25rem] border-3 border-outline bg-surface-inverse p-1
 										"
 							style={`
   										top: ${mobilePresentationTop}px;
@@ -399,26 +411,26 @@
 								<img
 									src={featuredGame.screenshot ? featuredGame.screenshot : playIcon}
 									alt={`${featuredGame.title} picture`}
-									class="size-full rounded-[0.9rem] rounded-b-none bg-dark-1 object-cover text-paper"
+									class="size-full rounded-[0.9rem] rounded-b-none bg-surface-inverse object-cover text-on-surface-inverse"
 								/>
 							</div>
 
 							<div
 								class="
   											flex flex-1 flex-col justify-between rounded-[0.9rem]
-  											rounded-t-none bg-dark-2 px-3 py-3
+  											rounded-t-none bg-surface-inverse px-3 py-3
 											"
 							>
 								<div class="space-y-1">
 									<h3
 										class="
 													  font-bricolage text-4xl leading-tight font-bold
-														whitespace-pre-line text-paper sm:text-3xl
+														whitespace-pre-line text-on-surface-inverse sm:text-3xl
 													"
 									>
 										{featuredGame.title}
 									</h3>
-									<p class="font-balsamiq text-lg leading-tight text-blue">
+									<p class="font-balsamiq text-lg leading-tight text-on-surface-blue">
 										{featuredGame.desc}
 									</p>
 								</div>
@@ -437,8 +449,8 @@
 
 										<p
 											class="
-  														w-max rounded-md bg-blue px-2 py-0.5 font-balsamiq
-                              text-base font-bold text-paper
+  														w-max rounded-md bg-on-surface-blue px-2 py-0.5 font-balsamiq
+                              text-base font-bold text-surface
 														"
 										>
 											{featuredGame.genre ? featuredGame.genre : 'Unknown'}
@@ -448,8 +460,8 @@
 									<a
 										href={featuredGame.href}
 										class="
-													  rounded-md bg-cyan p-2 outline-1 outline-offset-2
-														outline-paper transition-all duration-100 hover:bg-cyan-500
+													  rounded-md bg-on-surface-green p-2 outline-1 outline-offset-2
+														outline-surface transition-all duration-100 hover:brightness-90
 														active:scale-90
 													"
 										rel="external noopener noreferrer"
@@ -479,36 +491,38 @@
 			<RoughShape
 				type="triangle"
 				thickness={8}
-				class="absolute -top-20 left-0 size-12 rotate-45 text-cyan"
+				class="absolute -top-20 left-0 size-12 rotate-45 text-on-surface-green"
 			/>
 			<RoughShape
 				type="circle"
 				thickness={8}
-				class="absolute -top-25 right-2 size-14 text-red"
+				class="absolute -top-25 right-2 size-14 text-on-surface-red"
 			/>
 			<RoughShape
 				type="rectangle"
 				thickness={10}
-				class="absolute -top-28 left-[30%] size-10 -rotate-20 text-purple"
+				class="absolute -top-28 left-[30%] size-10 -rotate-20 text-on-surface-purple"
 			/>
 			<RoughShape
 				type="cross"
 				thickness={10}
-				class="absolute -top-15 right-[35%] size-8 rotate-10 text-blue"
+				class="absolute -top-15 right-[35%] size-8 rotate-10 text-on-surface-blue"
 			/>
 		</div>
 
 		<div class="flex h-full flex-col items-center justify-between gap-18">
 			<div class="flex flex-col items-center gap-4">
 				<p class="text-center text-xl">
-					Pause, there are many <b class="font-bricolage text-3xl text-cyan">MORE!</b>
+					Pause, there are many <b class="font-bricolage text-3xl text-on-surface-green"
+						>MORE!</b
+					>
 				</p>
 
 				<!-- The link list to discover more of my games -->
 				<!-- WIP -->
 				<div class="w-max">
 					<p
-						class="cursor-pointer rounded-xl bg-red px-3 py-2 text-lg text-paper hover:bg-red-600 active:scale-95"
+						class="cursor-pointer rounded-xl bg-on-surface-red px-3 py-2 text-lg text-surface hover:brightness-90 active:scale-95"
 					>
 						itch.io — WIP
 					</p>
@@ -519,7 +533,7 @@
 			<p class="font-bricolage text-xs font-medium">
 				Designed by the people from <a
 					href={resolve(artPageLink)}
-					class="font-bold text-blue underline">Art Department</a
+					class="font-bold text-on-surface-blue underline">Art Department</a
 				>.
 			</p>
 		</div>
@@ -541,7 +555,7 @@
 				<RoughShape
 					type={psIcon.type}
 					thickness={12}
-					class={`size-full text-${psIcon.color}`}
+					class={`size-full ${psIconColorClass[psIcon.color]}`}
 				/>
 			</div>
 		{/each}
