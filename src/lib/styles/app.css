@@ -31,7 +31,12 @@
 	h4,
 	h5,
 	h6 {
-		@apply text-on-surface-strong;
+		@apply font-semibold text-on-surface-strong;
+	}
+
+	/* Link */
+	a {
+		@apply text-on-surface-link underline hover:underline;
 	}
 }
 
